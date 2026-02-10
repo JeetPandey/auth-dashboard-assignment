@@ -1,0 +1,8 @@
+For production:
+
+Use PostgreSQL instead of SQLite
+Add refresh-token rotation
+Use environment variables
+Add role-based permissions
+Deploy frontend (Vercel/Netlify)
+Deploy backend (AWS / Render / Railway)
